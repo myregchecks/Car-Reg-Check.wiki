@@ -23,6 +23,6 @@ Company Name: My Car Reg Check
 
 Contact Person: Mr. Adam (Director)
 
-Email: [contact@mycarregcheck.co.uk](mailto:contact@mycarregcheck.co.uk)
+Email: [contact@regchecker.co.uk](mailto:contact@regchecker.co.uk)
 
-Website: https://mycarregcheck.co.uk/
+Website: https://regchecker.co.uk/
