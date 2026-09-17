@@ -1,3 +1,3 @@
-Check the history of any UK number plate with MyRegChecks. Get detailed information on car registrations, including MOT status, previous owners, and more to make an informed decision before purchasing a vehicle.
+Enter Any UK Registration Number For A Free Car Number Plate Check. Instantly View MOT History, Tax Status, Mileage, Previous Keepers, Write-off Records And More.
 
-https://myregchecks.co.uk/number-plate-check
+https://regchecker.co.uk/car-number-plate-check
